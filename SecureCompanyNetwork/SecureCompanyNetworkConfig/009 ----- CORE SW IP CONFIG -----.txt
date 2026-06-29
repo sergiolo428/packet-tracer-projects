@@ -1,0 +1,40 @@
+----- CORE SW IP CONFIG -----
+
+SW1
+
+ip routing
+
+int gi1/0/1
+no switchport
+no shut
+ip add 10.2.2.1 255.255.255.252
+exit
+
+int gi1/0/2
+no switchport
+no shut
+ip add 10.2.2.5 255.255.255.252
+exit
+
+do wr
+
+
+
+SW2
+
+ip routing
+
+int gi1/0/1
+no switchport
+no shut
+ip add 10.2.2.9 255.255.255.252
+exit
+
+int gi1/0/2
+no switchport
+no shut
+ip add 10.2.2.13 255.255.255.252
+exit
+
+do wr
+

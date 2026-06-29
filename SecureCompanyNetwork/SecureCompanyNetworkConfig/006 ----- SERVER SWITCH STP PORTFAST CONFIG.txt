@@ -1,0 +1,9 @@
+----- SERVER SWITCH STP PORTFAST CONFIG -----
+
+int range fa0/3-6, fa0/8-24
+spanning-tree portfast
+spanning-tree bpduguard enable
+exit
+
+do wr
+

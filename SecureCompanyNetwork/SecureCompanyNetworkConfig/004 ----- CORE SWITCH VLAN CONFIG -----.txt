@@ -1,0 +1,28 @@
+----- CORE SWITCH VLAN CONFIG -----
+
+int range gig1/0/3-8
+switchport mode trunk
+exit
+
+vlan 10
+name MGT
+exit
+
+vlan 20
+name LAN
+exit
+
+vlan 50
+name WLAN
+exit
+
+vlan 70
+name VOIP
+exit
+
+vlan 90
+name INSIDE-SERVERS
+exit
+
+do wr
+

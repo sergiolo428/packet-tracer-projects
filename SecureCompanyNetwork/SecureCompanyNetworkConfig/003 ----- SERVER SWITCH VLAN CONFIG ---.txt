@@ -1,0 +1,43 @@
+----- SERVER SWITCH VLAN CONFIG -----
+
+int range fa0/1-2
+switchport mode trunk 
+exit
+
+vlan 10
+name MGT
+exit
+
+vlan 20
+name LAN
+exit
+
+vlan 50
+name WLAN
+exit
+
+vlan 70
+name VOIP
+exit
+
+vlan 90
+name INSIDE-SERVERS
+exit
+
+int range fa0/3-5
+switchport mode access
+switchport access vlan 90
+exit
+
+int fa0/6
+switchport mode access
+switchport access vlan 50
+exit
+
+int fa0/7
+switchport mode trunk 
+exit
+
+do wr
+
+

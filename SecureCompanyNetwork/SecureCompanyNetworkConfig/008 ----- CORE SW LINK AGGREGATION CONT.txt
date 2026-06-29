@@ -1,0 +1,28 @@
+----- CORE SW LINK AGGREGATION CONTROL PROTOCOL CONFIG -----
+SW1
+
+int range gig1/0/9-11
+
+channel-group 1 mode active
+exit
+
+interface port-channel 1
+switchport mode trunk
+exit
+
+do wr
+
+
+
+SW2
+
+int range gig1/0/9-11
+
+channel-group 1 mode passive
+exit
+
+interface port-channel 1
+switchport mode trunk
+exit
+
+do wr

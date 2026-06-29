@@ -1,0 +1,8 @@
+----- DMZ SWITCH STP PORTFAST CONFIG -----
+
+int range fa0/1-24
+spanning-tree portfast
+spanning-tree bpduguard enable
+exit
+
+do wr

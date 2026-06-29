@@ -1,0 +1,52 @@
+----- FLOOR SWITCH VLAN CONFIG -----
+
+int range fa0/1-2
+switchport mode trunk 
+exit
+
+vlan 10
+name MGT
+exit
+
+vlan 20
+name LAN
+exit
+
+vlan 50
+name WLAN
+exit
+
+vlan 70
+name VOIP
+exit
+
+vlan 199
+name BLACKHOLE
+exit
+
+int range fa0/3-4
+switchport mode access
+switchport access vlan 20
+exit
+
+int range fa0/5-6
+switchport mode access
+switchport voice vlan 70
+exit
+
+int fa0/7
+switchport mode access
+switchport access vlan 50
+exit
+
+int range fa0/8-24, gig0/1-2
+switchport mode access
+switchport access vlan 199
+shutdown
+exit
+
+do wr
+
+
+
+
